@@ -1,0 +1,120 @@
+<html>
+
+<head>
+    <title>Information Form - Tech</title>
+</head>
+
+<body>
+    <form method="post">
+
+        <fieldset style="background-color: #FFFFF0;">
+            <legend>
+                <h1 style="background-color: #819A91; color: #3D4A45;">Employee Personal Form</h1>
+            </legend>
+
+            <fieldset style="background-color: #A7C1A8;">
+
+                <legend>
+                    <h2 style=" background-color: #D1D8BE; color: #3D4A45;"><br><br>YourName <br><br><br></h2>
+                </legend>
+                <br>
+                <table style="color: #1C2220;">
+                    <tr>
+                        <td><label for="Fn" style="font-size: x-large;">First Name</label></td>
+                        <td style="font-weight: bold;">:</td>
+                        <td><input style="background-color: #faf9ee;" required placeholder="Ex.Tasneem e.g." type="text"
+                                id="Fn" name="F"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="Ln" style="font-size: x-large;">Last Name</label></td>
+                        <td style="font-weight: bold;">:</td>
+                        <td><input style="background-color: #faf9ee;" required placeholder="Ex.Khaled e.g." type="text"
+                                id="Ln" name="L"></td>
+                    </tr>
+                </table>
+
+            </fieldset>
+            <br><br>
+            <table style="color: #1C2220;">
+                <tbody>
+                    <tr>
+                        <td><label for="tele" style="font-size: medium;">Your Phone</label></td>
+                        <td style="font-weight: bold;">:</td>
+                        <td><input style="background-color: #faf9ee;" required type="tel" id="tele" name="T"
+                                maxlength="11"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="email" style="font-size: medium;">Your E-mail</label></td>
+                        <td style="font-weight: bold;">:</td>
+                        <td><input style="background-color: #faf9ee;" required type="email" id="email" name="E"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="pass" style="font-size: medium;">Password</label></td>
+                        <td style="font-weight: bold;">:</td>
+                        <td><input style="background-color: #faf9ee;" required type="password" id="pass" name="P"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="sal" style="font-size: medium;">Your Salary</label></td>
+                        <td style="font-weight: bold;">:</td>
+                        <td><input style="background-color: #faf9ee;" required type="number" id="sal" name="S"
+                                min="8000"></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <br>
+
+            <table style="color: #1C2220;">
+                <thead>
+                    <tr><th colspan="2"><label style="color: #3D4A45;">Your Gender :</label></th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><label for="male">Male</label>
+                            <input type="radio" id="male" name="gen" value="Ml">
+                        </td>
+                        <td><label for="female">Female</label>
+                            <input type="radio" id="female" name="gen" value="Fml">
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <br>
+
+            <table style="color: #1C2220;">
+                <tbody>
+                    <tr>
+                        <td><input type="checkbox" id="Jn" name="j"></td>
+                        <td><label for="Jn">Junior</label></td>
+                    </tr>
+                    <tr>
+                        <td><input type="checkbox" id="Sn" name="S"></td>
+                        <td><label for="Sn">Senior</label></td>
+                    </tr>
+                </tbody>
+
+            </table>
+            <br>
+            <select style="background-color: #faf9ee;" name="Department" id="Department">
+                <option value="D">--Select Your Department--</option>
+                <optgroup label="Tech">
+                    <option value="FE">Front-End</option>
+                    <option value="BK">Back-End</option>
+                    <option value="AI">AI</option>
+
+                </optgroup>
+                <optgroup disabled label="Non-Tech">
+                    <option value="HR">HR</option>
+                    <option value="MK">Marketing</option>
+                </optgroup>
+            </select>
+            <br>
+            <input type="image" width="200" src="./button.png" alt="submit">
+
+        </fieldset>
+
+    </form>
+</body>
+
+</html>
